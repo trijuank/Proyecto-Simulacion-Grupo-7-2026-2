@@ -1,0 +1,11 @@
+# Entornos y archivos temporales de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Resultados generados al ejecutar main.py
+resultados/
+
+# Archivos temporales de Jupyter
+.ipynb_checkpoints/
